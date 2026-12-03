@@ -74,6 +74,8 @@ brew "luarocks"
 brew "tree-sitter"
 # Ambitious Vim-fork focused on extensibility and agility
 brew "neovim"
+# Network Kanji code conversion Filter (NKF)
+brew "nkf"
 # Port scanning utility for large networks
 brew "nmap"
 # Node.js version manager
@@ -126,8 +128,6 @@ brew "zsh-completions"
 brew "135yshr/tap/md2pdf", trusted: true
 # Coding agent with the IDE wired in
 brew "can1357/tap/omp", trusted: true
-# 3D creation suite
-cask "blender"
 # Anthropic's official Claude AI desktop app
 cask "claude"
 # Switch input sources with the left and right Command keys
@@ -136,7 +136,11 @@ cask "dominion525/tap/cmd-eikana", trusted: true
 cask "steipete/tap/codexbar", trusted: true
 # Voice and text chat software
 cask "discord"
+# Web browser
+cask "firefox"
+# Hack patched with Nerd Fonts developer icons
 cask "font-hack-nerd-font"
+# Sans serif typeface for Chinese, Japanese and Korean
 cask "font-noto-sans-cjk"
 # 2D and 3D game engine
 cask "godot", pin: true
