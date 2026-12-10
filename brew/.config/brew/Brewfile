@@ -2,6 +2,7 @@ tap "135yshr/tap"
 tap "can1357/tap"
 tap "dominion525/tap"
 tap "steipete/tap"
+tap "yksr-melt/meltype", "https://github.com/yksr-melt/Meltype.git"
 # Simple, modern, secure file encryption
 brew "age"
 # Clone of cat(1) with syntax highlighting and Git integration
@@ -156,6 +157,8 @@ cask "hammerspoon"
 cask "mactex-no-gui"
 # Open-source, self-hosted Slack-alternative
 cask "mattermost"
+# 半角/全角を押さずに、日本語と英語をそのまま打てる日本語入力 (英単語は英字のまま、ローマ字は日本語に)
+cask "yksr-melt/meltype/meltype"
 # Tool to reverse the direction of scrolling
 cask "scroll-reverser"
 # Team communication and collaboration software
